@@ -13,6 +13,15 @@ hingga bisa diakses di browser.
 > Untuk mereproduksi tampilan **persis sama**, gunakan repo **astra-wordpress-demo** —
 > lihat "Cara Cepat (Restore dari Repo Demo)" di bawah.
 
+### Bukti Tampilan
+
+| Halaman | Tampilan |
+|---------|----------|
+| Beranda — hero + pencarian/filter | ![Beranda](../screenshots/01-beranda-hero.png) |
+| Daftar pelatihan + footer | ![Daftar pelatihan](../screenshots/02-daftar-pelatihan-footer.png) |
+| Detail pelatihan (tabs + form) | ![Detail pelatihan](../screenshots/03-detail-pelatihan.png) |
+| Form pendaftaran bertahap | ![Form pendaftaran](../screenshots/04-form-pendaftaran.png) |
+
 ---
 
 ## 1. Spesifikasi yang Dibutuhkan

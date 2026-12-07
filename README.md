@@ -15,6 +15,17 @@ astra-wordpress-demo/
 └── plugins/widget-custom-elementor/   # plugin widget custom
 ```
 
+## Tampilan (Bukti)
+
+Tangkapan layar hasil akhir yang akan Anda dapatkan setelah restore:
+
+| Halaman | Tampilan |
+|---------|----------|
+| Beranda — hero + pencarian/filter pelatihan | ![Beranda](screenshots/01-beranda-hero.png) |
+| Daftar pelatihan + footer | ![Daftar pelatihan & footer](screenshots/02-daftar-pelatihan-footer.png) |
+| Detail pelatihan (tabs + form) | ![Detail pelatihan](screenshots/03-detail-pelatihan.png) |
+| Form pendaftaran bertahap | ![Form pendaftaran](screenshots/04-form-pendaftaran.png) |
+
 ## Yang TIDAK ada di repo (harus diinstall sendiri)
 
 WordPress core, tema Astra, dan plugin pihak ketiga tidak disertakan. Install versi berikut:
