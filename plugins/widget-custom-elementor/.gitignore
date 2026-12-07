@@ -1,0 +1,16 @@
+# Hasil bungkusan & cadangan
+*.zip
+/backup-*/
+/dist/
+
+# File sistem / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Log & sementara
+*.log
+/tmp/

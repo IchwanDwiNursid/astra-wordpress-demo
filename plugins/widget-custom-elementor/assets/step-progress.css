@@ -1,0 +1,40 @@
+.wce-sp {
+	width: 100%;
+}
+
+.wce-sp__bar {
+	display: flex;
+	gap: 10px;
+}
+
+.wce-sp__seg {
+	flex: 1;
+	height: 8px;
+	border-radius: 8px;
+	background: #e3e6eb;
+	transition: background-color 0.4s ease;
+}
+
+.wce-sp__seg.is-selesai {
+	background: #4caf50;
+}
+
+.wce-sp__labels {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	margin-top: 12px;
+	color: #8a8f98;
+	font-size: 0.95em;
+}
+
+.wce-sp__kanan {
+	text-align: right;
+}
+
+@media (max-width: 480px) {
+	.wce-sp__labels {
+		font-size: 0.85em;
+	}
+}

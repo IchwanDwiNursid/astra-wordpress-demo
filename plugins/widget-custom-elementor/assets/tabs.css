@@ -1,0 +1,71 @@
+.wce-tabs__nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 36px;
+	border-bottom: 1px solid #e3e6eb;
+}
+
+.wce-tabs__tab {
+	position: relative;
+	padding: 0 0 14px;
+	margin: 0;
+	border: 0;
+	background: none;
+	font: inherit;
+	font-size: 1.1em;
+	font-weight: 700;
+	color: #1a1a1a;
+	cursor: pointer;
+	white-space: nowrap;
+	transition: color 0.2s;
+}
+
+.wce-tabs__tab::after {
+	content: "";
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: -1px;
+	height: 3px;
+	border-radius: 3px 3px 0 0;
+	background-color: transparent;
+	transition: background-color 0.2s;
+}
+
+.wce-tabs__tab:hover {
+	color: #1f4b9c;
+}
+
+.wce-tabs__tab.is-aktif {
+	color: #1f4b9c;
+}
+
+.wce-tabs__tab.is-aktif::after {
+	background-color: #1f4b9c;
+}
+
+.wce-tabs__tab:focus-visible {
+	outline: 2px solid #1f4b9c;
+	outline-offset: 3px;
+}
+
+.wce-tabs__panel {
+	padding-top: 24px;
+}
+
+.wce-tabs__panel[hidden] {
+	display: none;
+}
+
+/* Scroll horizontal di layar sempit */
+@media (max-width: 600px) {
+	.wce-tabs__nav {
+		flex-wrap: nowrap;
+		overflow-x: auto;
+		gap: 24px;
+		-webkit-overflow-scrolling: touch;
+	}
+	.wce-tabs__nav::-webkit-scrollbar {
+		display: none;
+	}
+}

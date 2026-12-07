@@ -1,0 +1,220 @@
+.wce-ft {
+	background: #0a1a3f;
+	color: #aeb6c7;
+	padding: 60px 40px 30px;
+	font-size: 15px;
+	line-height: 1.7;
+}
+
+.wce-ft__grid {
+	display: grid;
+	grid-template-columns: 1.7fr 1fr 1.1fr;
+	gap: 40px;
+	max-width: 1200px;
+	margin: 0 auto;
+}
+
+.wce-ft__teks {
+	color: #aeb6c7;
+}
+
+/* ---- Profil ---- */
+.wce-ft__logo {
+	margin-bottom: 26px;
+}
+
+.wce-ft__logo img {
+	width: 160px;
+	height: auto;
+	display: block;
+}
+
+.wce-ft__nama {
+	color: #ffffff;
+	font-weight: 700;
+	letter-spacing: 0.02em;
+	padding-bottom: 18px;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.wce-ft__alamat {
+	padding: 18px 0;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+	max-width: 440px;
+}
+
+.wce-ft__badges {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 36px;
+	margin-top: 22px;
+}
+
+.wce-ft__badge-label {
+	margin-bottom: 12px;
+	font-size: 0.95em;
+}
+
+.wce-ft__badge-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 14px;
+	align-items: center;
+}
+
+.wce-ft__badge {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 64px;
+	height: 64px;
+	padding: 8px 14px;
+	background: #ffffff;
+	border-radius: 999px;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+.wce-ft__badge img {
+	max-height: 44px;
+	max-width: 120px;
+	width: auto;
+	display: block;
+}
+
+/* ---- Judul kolom ---- */
+.wce-ft__judul {
+	color: #cdd5e6;
+	font-size: 1.15em;
+	font-weight: 600;
+	margin-bottom: 22px;
+}
+
+/* ---- Navigasi ---- */
+.wce-ft__nav ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.wce-ft__nav li {
+	margin-bottom: 16px;
+}
+
+.wce-ft__nav a {
+	color: #aeb6c7;
+	text-decoration: none;
+	transition: color 0.2s;
+}
+
+.wce-ft__nav a:hover {
+	color: #ffffff;
+}
+
+/* ---- Bantuan ---- */
+.wce-ft__kontak {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	margin-bottom: 22px;
+	color: #aeb6c7;
+	text-decoration: none;
+	transition: color 0.2s;
+}
+
+.wce-ft__kontak:hover {
+	color: #ffffff;
+}
+
+.wce-ft__bantuan-ikon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	width: 44px;
+	height: 44px;
+	border-radius: 50%;
+	background: #2558b6;
+	color: #ffffff;
+}
+
+.wce-ft__bantuan-ikon svg {
+	width: 22px;
+	height: 22px;
+}
+
+.wce-ft__kontak-teks {
+	display: flex;
+	flex-direction: column;
+	line-height: 1.4;
+}
+
+.wce-ft__kontak-label {
+	color: #cdd5e6;
+	font-weight: 600;
+}
+
+/* ---- Baris bawah ---- */
+.wce-ft__bawah {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 18px;
+	max-width: 1200px;
+	margin: 40px auto 0;
+	padding-top: 24px;
+	border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.wce-ft__sosial {
+	display: flex;
+	gap: 12px;
+}
+
+.wce-ft__sosial a {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 38px;
+	height: 38px;
+	border-radius: 50%;
+	background: #2558b6;
+	color: #ffffff;
+	text-decoration: none;
+	transition: filter 0.2s, transform 0.2s;
+}
+
+.wce-ft__sosial a:hover {
+	filter: brightness(1.2);
+	transform: translateY(-2px);
+}
+
+.wce-ft__sosial svg {
+	width: 16px;
+	height: 16px;
+	fill: currentColor;
+}
+
+/* ---- Responsif ---- */
+@media (max-width: 1024px) {
+	.wce-ft__grid {
+		grid-template-columns: 1fr 1fr;
+		gap: 36px;
+	}
+	.wce-ft__profil {
+		grid-column: 1 / -1;
+	}
+}
+
+@media (max-width: 600px) {
+	.wce-ft {
+		padding: 40px 22px 24px;
+	}
+	.wce-ft__grid {
+		grid-template-columns: 1fr;
+	}
+	.wce-ft__bawah {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}

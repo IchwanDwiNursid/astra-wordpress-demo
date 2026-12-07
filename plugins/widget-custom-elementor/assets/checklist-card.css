@@ -1,0 +1,98 @@
+.wce-cl {
+	background: #f7f8fa;
+	border-radius: 12px;
+	padding: 20px 24px;
+}
+
+.wce-cl__judul-wrap {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	width: 100%;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: none;
+	font: inherit;
+	text-align: left;
+	color: inherit;
+}
+
+.wce-cl--lipat .wce-cl__judul-wrap {
+	cursor: pointer;
+}
+
+.wce-cl__judul {
+	color: #1a2b4a;
+	font-weight: 600;
+	font-size: 1.02em;
+}
+
+.wce-cl__chevron {
+	display: inline-flex;
+	flex-shrink: 0;
+	color: #1a2b4a;
+	transition: transform 0.25s ease;
+}
+
+.wce-cl__chevron svg {
+	width: 20px;
+	height: 20px;
+}
+
+/* Chevron menunjuk ke atas saat terbuka, ke bawah saat tertutup */
+.wce-cl.is-tutup .wce-cl__chevron {
+	transform: rotate(180deg);
+}
+
+.wce-cl__isi {
+	margin-top: 18px;
+}
+
+.wce-cl__isi[hidden] {
+	display: none;
+}
+
+/* Jika tanpa judul, isi tidak perlu jarak atas */
+.wce-cl__judul-wrap + .wce-cl__isi {
+	margin-top: 18px;
+}
+
+.wce-cl > .wce-cl__isi:first-child {
+	margin-top: 0;
+}
+
+.wce-cl__list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.wce-cl__item {
+	display: flex;
+	align-items: flex-start;
+	gap: 12px;
+	line-height: 1.5;
+}
+
+.wce-cl__ikon {
+	display: inline-flex;
+	flex-shrink: 0;
+	margin-top: 2px;
+	font-size: 18px;
+	color: #1f4b9c;
+}
+
+.wce-cl__ikon svg {
+	width: 18px;
+	height: 18px;
+	fill: currentColor;
+}
+
+.wce-cl__item span:last-child {
+	color: #4a5568;
+}

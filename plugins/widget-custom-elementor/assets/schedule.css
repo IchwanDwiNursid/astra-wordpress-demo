@@ -1,0 +1,76 @@
+.wce-sch {
+	--wce-sch-cols: repeat(3, 1fr);
+	width: 100%;
+}
+
+.wce-sch__head {
+	display: grid;
+	grid-template-columns: var(--wce-sch-cols);
+	background: #1a2240;
+	border-radius: 10px;
+}
+
+.wce-sch__head .wce-sch__sel {
+	color: #ffffff;
+	font-weight: 600;
+}
+
+.wce-sch__body {
+	border: 1px solid #eceef1;
+	border-top: 0;
+	border-radius: 0 0 10px 10px;
+	margin-top: 8px;
+	overflow: hidden;
+}
+
+.wce-sch__row {
+	display: grid;
+	grid-template-columns: var(--wce-sch-cols);
+	background: #ffffff;
+}
+
+.wce-sch__row + .wce-sch__row {
+	border-top: 1px solid #eceef1;
+}
+
+.wce-sch__sel {
+	padding: 16px 20px;
+	color: #5b616b;
+	line-height: 1.5;
+	word-break: break-word;
+}
+
+.wce-sch__body .wce-sch__sel {
+	color: #5b616b;
+}
+
+/* Responsif: di layar sempit tiap baris jadi kartu bertumpuk */
+@media (max-width: 600px) {
+	.wce-sch__head {
+		display: none;
+	}
+
+	.wce-sch__body {
+		border-top: 1px solid #eceef1;
+		border-radius: 10px;
+		margin-top: 0;
+	}
+
+	.wce-sch__row {
+		display: block;
+		padding: 8px 0;
+	}
+
+	.wce-sch__row .wce-sch__sel {
+		display: flex;
+		justify-content: space-between;
+		gap: 16px;
+		padding: 8px 20px;
+	}
+
+	.wce-sch__row .wce-sch__sel::before {
+		content: attr(data-label);
+		font-weight: 600;
+		color: #1a2240;
+	}
+}

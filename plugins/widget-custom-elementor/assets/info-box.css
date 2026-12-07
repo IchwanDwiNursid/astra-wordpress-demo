@@ -1,0 +1,67 @@
+.wce-ib {
+	--wce-ib-bg: #e8eefb;
+	--wce-ib-color: #1f4b9c;
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	padding: 20px 24px;
+	border-radius: 12px;
+	background: var(--wce-ib-bg);
+	color: var(--wce-ib-color);
+	text-decoration: none;
+	transition: filter 0.2s;
+}
+
+a.wce-ib:hover {
+	filter: brightness(0.96);
+	color: var(--wce-ib-color);
+}
+
+/* Preset: Biru (default) */
+.wce-ib--biru {
+	--wce-ib-bg: #e8eefb;
+	--wce-ib-color: #1f4b9c;
+}
+
+/* Preset: Hijau */
+.wce-ib--hijau {
+	--wce-ib-bg: #e6f7ed;
+	--wce-ib-color: #1a7d42;
+}
+
+/* Preset: Kuning */
+.wce-ib--kuning {
+	--wce-ib-bg: #fef7e0;
+	--wce-ib-color: #9a6b00;
+}
+
+/* Preset: Merah */
+.wce-ib--merah {
+	--wce-ib-bg: #fde8e8;
+	--wce-ib-color: #c33a3a;
+}
+
+/* Preset: Abu */
+.wce-ib--abu {
+	--wce-ib-bg: #f1f3f5;
+	--wce-ib-color: #5b616b;
+}
+
+.wce-ib__ikon {
+	flex-shrink: 0;
+	font-size: 22px;
+	line-height: 1;
+	display: inline-flex;
+	align-items: center;
+}
+
+.wce-ib__ikon svg {
+	width: 22px;
+	height: 22px;
+	fill: currentColor;
+}
+
+.wce-ib__teks {
+	font-weight: 600;
+	line-height: 1.5;
+}

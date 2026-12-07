@@ -1,0 +1,59 @@
+.wce-ti-wrap {
+	display: flex;
+	justify-content: center;
+}
+
+.wce-ti {
+	display: inline-flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	gap: 0;
+	padding: 24px 20px;
+	background: #ffffff;
+	border: 1px solid #e3e6eb;
+	border-radius: 14px;
+	text-decoration: none;
+	color: inherit;
+	cursor: pointer;
+	transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+a.wce-ti:hover {
+	background-color: #f0f4ff;
+	transform: translateY(-2px);
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+	color: inherit;
+}
+
+.wce-ti__ikon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 36px;
+	line-height: 1;
+	color: #1f4b9c;
+	padding: 14px;
+	border-radius: 50%;
+	margin-bottom: 14px;
+}
+
+.wce-ti__ikon svg {
+	width: 36px;
+	height: 36px;
+	fill: currentColor;
+}
+
+.wce-ti__judul {
+	font-size: 1em;
+	font-weight: 700;
+	color: #1a1a1a;
+	line-height: 1.4;
+}
+
+.wce-ti__ket {
+	font-size: 0.85em;
+	color: #8a8f98;
+	line-height: 1.5;
+	margin-top: 4px;
+}

@@ -1,0 +1,142 @@
+.wce-cari {
+	--wce-utama: #1f4b9c;
+	--wce-garis: #e6e8ec;
+	--wce-latar: #ffffff;
+	--wce-tinggi: 50px;
+	font-size: 15px;
+	color: #3a3f47;
+}
+
+.wce-cari__baris {
+	display: flex;
+	gap: 16px;
+	align-items: center;
+}
+
+.wce-cari__kolom {
+	flex: 1;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	height: var(--wce-tinggi);
+	padding: 0 20px;
+	margin: 0;
+	background: var(--wce-latar);
+	border: 1px solid var(--wce-garis);
+	border-radius: 999px;
+	cursor: text;
+	transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.wce-cari__kolom:focus-within {
+	border-color: var(--wce-utama);
+	box-shadow: 0 0 0 3px rgba(31, 75, 156, 0.12);
+}
+
+.wce-cari__ikon {
+	width: 22px;
+	height: 22px;
+	flex-shrink: 0;
+	color: #3a3f47;
+}
+
+.wce-cari .wce-cari__kolom input[type="search"] {
+	flex: 1;
+	min-width: 0;
+	height: 100%;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	box-shadow: none;
+	outline: none;
+	font: inherit;
+	color: inherit;
+}
+
+.wce-cari .wce-cari__kolom input::placeholder {
+	color: #9aa0a8;
+}
+
+.wce-cari .wce-cari__tombol {
+	height: var(--wce-tinggi);
+	padding: 0 26px;
+	border: 0;
+	border-radius: 999px;
+	background: var(--wce-utama);
+	color: #ffffff;
+	font: inherit;
+	font-weight: 700;
+	white-space: nowrap;
+	cursor: pointer;
+	transition: filter 0.2s;
+}
+
+.wce-cari .wce-cari__tombol:hover,
+.wce-cari .wce-cari__tombol:focus {
+	filter: brightness(1.12);
+	background: var(--wce-utama);
+	color: #ffffff;
+}
+
+.wce-cari__filter {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-top: 22px;
+}
+
+.wce-cari__pill {
+	position: relative;
+	display: inline-flex;
+}
+
+.wce-cari__pill::after {
+	content: "";
+	position: absolute;
+	right: 16px;
+	top: 50%;
+	width: 6px;
+	height: 6px;
+	border-right: 2px solid currentColor;
+	border-bottom: 2px solid currentColor;
+	transform: translateY(-70%) rotate(45deg);
+	pointer-events: none;
+}
+
+.wce-cari .wce-cari__pill select {
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	appearance: none;
+	height: 44px;
+	padding: 0 40px 0 16px;
+	margin: 0;
+	background: var(--wce-latar);
+	border: 1px solid var(--wce-garis);
+	border-radius: 999px;
+	font: inherit;
+	font-size: 0.95em;
+	color: inherit;
+	cursor: pointer;
+	transition: border-color 0.2s;
+}
+
+.wce-cari .wce-cari__pill select:hover,
+.wce-cari .wce-cari__pill select:focus {
+	border-color: var(--wce-utama);
+	outline: none;
+}
+
+@media (max-width: 767px) {
+	.wce-cari__baris {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.wce-cari .wce-cari__tombol {
+		width: 100%;
+	}
+
+	.wce-cari__filter {
+		gap: 8px;
+	}
+}

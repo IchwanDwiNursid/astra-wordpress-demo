@@ -1,0 +1,11 @@
+# File sistem / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Dump sementara
+database/_raw.sql
+*.log
