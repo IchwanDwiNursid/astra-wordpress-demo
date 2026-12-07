@@ -6,6 +6,37 @@ secara persis. Berisi database, media, dan plugin custom. Ini proyek **latihan**
 > ⚠️ Password & data di dump sudah **dibersihkan** (lihat bagian Login). Jangan pakai
 > untuk produksi tanpa mengganti kredensial & secret.
 
+## Ringkasan Pekerjaan
+
+Proyek ini adalah website profil & pendaftaran pelatihan (WordPress + Astra + Elementor)
+yang dirancang sepenuhnya oleh **Ichwan** selaku *architect*. Seluruh keputusan
+arsitektur sistem, pemilihan *layout*, dan *typography* berada di tangan Ichwan;
+pengerjaan kode dilakukan berdasarkan arahan dan keputusan tersebut.
+
+**Lingkup & tanggung jawab**
+
+- **Arsitektur & desain — Ichwan (Architect).** Menentukan struktur halaman, alur
+  pengguna, tata letak (*layout*), *typography*, serta spesifikasi setiap komponen dan
+  widget custom. Semua *custom plugin* dirancang dan diputuskan oleh Ichwan.
+- **Implementasi kode — AI (asisten).** Menuliskan kode sesuai instruksi dan keputusan
+  arsitek, tanpa mengambil keputusan desain secara mandiri.
+
+**Komponen paling kompleks — plugin widget custom.**
+Bagian tersulit dari proyek ini adalah pembuatan **plugin widget Elementor custom**.
+Widget bawaan Elementor dinilai tidak lengkap dan sebagian besar berbayar, sehingga
+diputuskan untuk membangun sendiri satu set widget (kategori **Widget Custom**) yang
+sesuai kebutuhan: kartu layanan, kartu pelatihan, pencarian & filter, tabs, schedule,
+*step progress*, *typing text*, footer, hingga *field input*.
+
+**Validasi form (dummy validation).**
+Kode dilengkapi validasi sisi klien yang memeriksa apakah input berupa **email** yang
+valid, **nomor HP** yang valid, serta mendeteksi **field wajib yang belum diisi** —
+lengkap dengan pesan error yang jelas untuk setiap kasus.
+
+**Prinsip pengerjaan.**
+Proyek dibuat **se-*user-friendly* mungkin tanpa mengurangi kualitas maupun efektivitas**:
+animasi halus, umpan balik yang jelas, dan komponen yang konsisten di seluruh halaman.
+
 ## Isi Repo
 
 ```
